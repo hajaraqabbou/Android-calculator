@@ -29,8 +29,7 @@ Application Android regroupant trois modes de calcul : standard, scientifique et
 
 Présentation des trois modes de calcul.
 
-https://github.com/user-attachments/assets/0eca77eb-75b1-4490-9bfd-acac62670712
-
+https://github.com/user-attachments/assets/54402b02-c887-4ce8-8e39-7c60b08c44c1
 
 ## Exécution
 
